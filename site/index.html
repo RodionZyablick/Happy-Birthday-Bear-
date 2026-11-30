@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09090d">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:title" content="Для тебя ✦">
+  <meta property="og:description" content="Открой подарок">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/preview.jpg">
+  <meta property="og:image:width" content="720">
+  <meta property="og:image:height" content="1280">
+  <title>Для тебя ✦</title>
+  <link rel="stylesheet" href="card.css?v=2">
+  <link rel="preload" as="image" href="gift.webp">
+  <link rel="preload" as="image" href="bear.webp">
+  <script defer src="scene.js?v=2"></script>
+  <script defer src="card.js?v=2"></script>
+</head>
+<body>
+  <main class="card" data-step="loading">
+    <section class="display" aria-label="Открытка">
+      <header class="topbar">
+        <h1><span aria-hidden="true">✦</span> Для тебя</h1>
+        <button class="icon audio" type="button" aria-label="Звук" aria-pressed="false" hidden><span aria-hidden="true">♫</span></button>
+      </header>
+      <div class="stage">
+        <canvas width="384" height="500" aria-hidden="true"></canvas>
+        <button class="heart" type="button" aria-label="Сердце мишки" hidden></button>
+        <p class="sr-only greeting" role="status"></p>
+        <p class="sr-only heartbeat" role="status"></p>
+      </div>
+      <div class="controls">
+        <button class="action" type="button" disabled><span aria-hidden="true">✧</span><span class="label">Открыть подарок</span></button>
+        <button class="icon replay" type="button" aria-label="Повторить" hidden>↻</button>
+        <a class="fallback" href="happy-birthday.mp4" hidden>Открыть видео</a>
+        <noscript><a href="happy-birthday.mp4">Открыть видео</a></noscript>
+      </div>
+      <p class="wish" aria-live="polite"></p>
+    </section>
+  </main>
+</body>
+</html>
